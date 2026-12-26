@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Loja fictícia para praticar testes de software, com um modo que contém seis defeitos.">
+<title>Loja de treino</title>
+<link rel="stylesheet" href="loja.css">
+</head>
+<body>
+<header><a href="#produtos" class="marca">Loja de treino</a><nav id="menu" aria-label="Principal"></nav></header>
+<p id="faixa" class="faixa" hidden></p>
+<main id="tela" tabindex="-1"></main>
+<footer>Loja fictícia para praticar testes. Nada é vendido e nenhum pagamento é real. <a id="alternar"></a></footer>
+<noscript>A loja precisa de JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

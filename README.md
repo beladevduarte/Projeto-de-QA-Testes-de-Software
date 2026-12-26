@@ -1,98 +1,58 @@
-# 🧪 Projeto – O Dia a Dia de um QA: Prática de Testes Manuais Funcionais
+# Projeto de QA: do requisito ao relatório de bug
 
-Este repositório apresenta a entrega completa do desafio **"O dia a dia de um QA: A prática de testes manuais funcionais"**, realizado como parte do programa da DIO.
+[![testes](https://github.com/beladevduarte/Projeto-de-QA-Testes-de-Software/actions/workflows/testes.yml/badge.svg)](https://github.com/beladevduarte/Projeto-de-QA-Testes-de-Software/actions/workflows/testes.yml)
 
-O projeto simula o trabalho real de um QA em um ambiente ágil, aplicando desde a análise de requisitos até a criação de casos de teste, documentação e construção do fluxo de trabalho.
+O trabalho de QA em uma loja com login, carrinho e Pix: histórias de usuário, casos de teste, automação e relatórios de bug. A loja tem uma versão correta e outra com seis defeitos, para provar que os testes encontram problemas.
 
----
+**[Abrir a loja](https://beladevduarte.github.io/Projeto-de-QA-Testes-de-Software/loja/)** · **[Procurar os seis defeitos](https://beladevduarte.github.io/Projeto-de-QA-Testes-de-Software/loja/?defeitos=todos)**
 
-## 🚀 Objetivo do Projeto
+![Carrinho da loja de treino com o modo de defeitos ligado](docs/loja.png)
 
-- Definir o **workflow do time** e o **ciclo de vida do bug**
-- Criar **User Stories reais**, seguindo o padrão INVEST
-- Documentar testes utilizando:
-  - ✔ Casos de teste Step-by-Step  
-  - ✔ Cenários BDD (Given / When / Then)
-- Construir um **Mind Map completo** da User Story
-- Organizar um **Ciclo de Testes**
-- Usar ferramentas de mercado como Jira, Zephyr e Confluence
+A loja é fictícia: nada é vendido, e o Pix é simulado. As contas de treino aparecem na tela de login.
 
----
+## Entregas
 
-## 🧩 Entregas Realizadas
+| Etapa | Onde está |
+| --- | --- |
+| Fluxo do time e ciclo de vida do bug | [docs/fluxo-e-ciclo-do-bug.md](docs/fluxo-e-ciclo-do-bug.md) |
+| Histórias de usuário, critérios de aceite e INVEST | [docs/historias-de-usuario.md](docs/historias-de-usuario.md) |
+| 16 casos de teste passo a passo | [docs/casos-de-teste.md](docs/casos-de-teste.md) |
+| Cenários em BDD (Dado, Quando, Então) | [docs/cenarios](docs/cenarios) |
+| Ciclo de testes e resultado | [docs/ciclo-de-testes.md](docs/ciclo-de-testes.md) |
+| Seis relatórios de bug | [docs/relatorios-de-bug.md](docs/relatorios-de-bug.md) |
+| Mapas mentais da entrega original | [entrega-2025](entrega-2025) |
 
-| Etapa | Descrição | Arquivo |
-|------|-----------|---------|
-| 1️⃣ | Fluxo de trabalho e ciclo de vida do bug | `Fluxo-de-Trabalho.pdf` |
-| 2️⃣ | User Stories documentadas | `User-Stories.pdf` |
-| 3️⃣ | Mind Map da User Story “Login com Credenciais Válidas” | `MindMap-Login.png` |
-| 4️⃣ | Casos de Teste Step-by-Step | `Casos-StepByStep.pdf` |
-| 5️⃣ | Casos BDD (Given / When / Then) | `Casos-BDD.pdf` |
-| 6️⃣ | Ciclo de Testes | `Ciclo-de-Testes.pdf` |
+## Como os testes provam que funcionam
 
----
+Um teste que passa sempre não diz nada. Aqui, cada defeito é ligado sozinho, e o caso correspondente precisa falhar:
 
-## 🧠 User Stories Criadas
+| Defeito | Caso que encontra |
+| --- | --- |
+| BUG-01 O login revela quais usuários existem | CT-02 |
+| BUG-02 O total ignora a quantidade | CT-07 |
+| BUG-03 Um Pix vencido ainda pode ser pago | CT-13 |
+| BUG-04 O carrinho continua cheio depois do pagamento | CT-12 |
+| BUG-05 Remover um item tira outro do carrinho | CT-09 |
+| BUG-06 Sair não encerra a sessão | CT-06 |
 
-### **1. Login com Credenciais Válidas**
-**Como** cliente cadastrado,  
-**quero** fazer login na plataforma SwagLabs,  
-**para** acessar minha conta e realizar compras.
+Outro teste confere se a documentação acompanha a automação: um caso documentado sem teste, ou o contrário, quebra o CI.
 
-### **2. Pagamento via PIX**
-**Como** cliente da loja,  
-**quero** realizar pagamento via PIX,  
-**para** finalizar minha compra rapidamente e sem taxas.
+## Rodar no seu computador
 
----
+Com [Node.js](https://nodejs.org) 22 ou mais novo:
 
-## 🧭 Ferramentas Utilizadas
+```bash
+npm ci
+npx playwright install chromium
+npm test
+```
 
-- 🧰 **Jira Software** – Gerenciamento ágil do backlog  
-- 📋 **Zephyr Scale** – Criação e execução de casos de teste  
-- 🧠 **Confluence** – Documentação e mind maps  
-- 💻 **GitHub** – Repositório de entrega  
-- 🌐 **SauceDemo** – Aplicação base para testes manuais  
+Para abrir só a loja, use `npm run loja`.
 
----
+## Origem
 
-## 📘 Casos de Teste Criados
+O projeto começou em novembro de 2025, no desafio "O dia a dia de um QA", da DIO, com histórias e mapas mentais sobre o SauceDemo. Em dezembro de 2026, ganhou a loja própria, porque o SauceDemo não tem Pix, além dos casos detalhados, da automação e dos relatórios.
 
-### ✔ **Step-by-Step**
-- Login com credenciais válidas  
-- Login com credenciais inválidas  
+## Licença
 
-### ✔ **BDD (Given / When / Then)**
-- Login bem-sucedido  
-- Login falho por credenciais incorretas  
-
----
-
-## 🌀 Ciclo de Testes
-
-O ciclo de testes foi organizado conforme boas práticas de QA:
-
-- Testes positivos e negativos  
-- Testes de interface  
-- Testes funcionais  
-- Testes exploratórios  
-- Reteste e regressão  
-
----
-
-## 👨‍💻 Autora
-
-**Isabela Duarte**  
-Projeto SwagLabs Shopping  
-
----
-
-## ✅ Conclusão
-
-Este projeto representa o ciclo completo de trabalho de um QA dentro de um time ágil, incluindo:
-
-- Estruturação do workflow  
-- Definição e documentação de User Stories  
-- Planejamento e execução de testes manuais  
-- Uso das principais ferramentas de mercado  
-
+Todos os direitos reservados. O código está público para leitura e avaliação; para reutilizar, peça autorização. Veja o arquivo [LICENSE](LICENSE).

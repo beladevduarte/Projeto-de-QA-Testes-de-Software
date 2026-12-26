@@ -1,0 +1,18 @@
+{
+  "name": "projeto-de-qa",
+  "version": "2.0.0",
+  "description": "Do requisito ao relatório de bug, com casos de teste documentados e automatizados",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "loja": "node testes/servidor.js",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

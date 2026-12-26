@@ -1,0 +1,33 @@
+:root { --tinta: #1d2a2f; --suave: #55666d; --linha: #d5dfe1; --fundo: #f3f6f5; --acao: #0b6b5d; --erro: #a8231c; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 16px/1.5 system-ui, 'Segoe UI', sans-serif; color: var(--tinta); background: var(--fundo); min-height: 100vh; display: flex; flex-direction: column; }
+header { background: #fff; border-bottom: 1px solid var(--linha); padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; }
+.marca { font-weight: 700; font-size: 18px; color: var(--tinta); text-decoration: none; }
+nav { display: flex; gap: 16px; align-items: center; }
+a { color: var(--acao); }
+main { flex: 1; width: 100%; max-width: 860px; margin: 0 auto; padding: 32px 20px; }
+main:focus { outline: none; }
+:focus-visible { outline: 3px solid #e3a008; outline-offset: 2px; }
+h1 { font-size: 26px; margin-bottom: 6px; }
+.sub { color: var(--suave); margin-bottom: 20px; }
+.caixa { background: #fff; border: 1px solid var(--linha); border-radius: 10px; padding: 20px; }
+.estreita { max-width: 420px; margin: 0 auto; }
+label { display: block; font-weight: 600; margin: 14px 0 4px; }
+input { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid #9fb0b4; border-radius: 7px; background: #fff; }
+button { font: inherit; font-weight: 600; cursor: pointer; border-radius: 7px; border: 1px solid var(--acao); background: var(--acao); color: #fff; padding: 9px 16px; }
+button:disabled { background: #7c8d90; border-color: #7c8d90; cursor: not-allowed; }
+button.leve { background: #fff; color: var(--acao); }
+form button { margin-top: 18px; width: 100%; }
+.erro { color: var(--erro); font-weight: 600; min-height: 24px; margin-top: 12px; }
+.dica { margin-top: 18px; font-size: 14px; color: var(--suave); }
+.lista { list-style: none; padding: 0; display: grid; gap: 12px; }
+.lista li { background: #fff; border: 1px solid var(--linha); border-radius: 10px; padding: 14px 18px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.lista .nome { flex: 1 1 160px; font-weight: 600; }
+.lista .nome small { display: block; font-weight: 400; color: var(--suave); }
+.quantidade { display: flex; align-items: center; gap: 10px; }
+.quantidade button { width: 38px; padding: 6px 0; }
+.total { display: flex; justify-content: space-between; font-size: 20px; font-weight: 700; margin: 20px 0; }
+code { display: block; background: var(--fundo); border: 1px dashed #9fb0b4; border-radius: 7px; padding: 12px; overflow-wrap: anywhere; margin: 12px 0; }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.faixa { background: #fff3cd; border-bottom: 1px solid #e6cf83; padding: 8px 24px; font-size: 14px; }
+footer { padding: 18px 24px; border-top: 1px solid var(--linha); font-size: 14px; color: var(--suave); text-align: center; }
